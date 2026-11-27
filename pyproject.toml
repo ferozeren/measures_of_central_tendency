@@ -1,0 +1,21 @@
+[project]
+name = "measures-of-central-tendency"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ferozeren", email = "ferozeren@proton.me" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "mathplot>=0.1",
+    "numpy>=2.5.5",
+]
+
+[project.scripts]
+measures-of-central-tendency = "measures_of_central_tendency:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
